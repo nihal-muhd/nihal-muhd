@@ -4,7 +4,7 @@
 
 > I build full stack web applications, from API and database design to the UI, and lead the teams that ship them.
 
-I'm a Full Stack Developer from Calicut, Kerala, with 3.5 years of experience building production applications with React.js, Next.js, Node.js, TypeScript and MongoDB. I've worked as a Senior Software Developer leading a team of 5 developers and 2 UI/UX designers, and as the main technical contact for clients in Kuwait and Qatar. These days I work as a freelance full stack developer.
+I'm a Full Stack Developer from Calicut, Kerala, with 3.5 years of experience building production applications with React.js, Next.js, Node.js, TypeScript and MongoDB. I've worked as a Senior Software Developer leading a team of 5 developers. These days I work as a freelance full stack developer.
 
 ---
 
